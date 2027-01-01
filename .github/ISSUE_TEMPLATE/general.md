@@ -8,8 +8,4 @@ note: This issue template is duplicated in the .github repo; keep both in sync
 
 ### Problem
 
- 
-
 ### Context
-
- 

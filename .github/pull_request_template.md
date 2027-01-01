@@ -1,7 +1,3 @@
 ### Problem
 
- 
-
 ### Context
-
- 

@@ -22,5 +22,3 @@ If anything along the way has prevented the test from being run, or the expected
 1. Modify the issue title to accurately describe the failure (like you would for a behavioral issue)
 
 ## Tests
-
- 
