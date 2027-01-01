@@ -1,13 +1,11 @@
 ---
 name: Behavioral issue
 about: For issues where there is existing understanding of the correct behavior. e.g. bugs.
-title: 
+title:
 labels: needs triage
 ---
 
 ### Repro Steps
-
- 
 
 1. open the app
 1. perform the action that triggers the problem
@@ -18,8 +16,4 @@ labels: needs triage
 
 ### Impact
 
- 
-
 ### Context
-
- 
